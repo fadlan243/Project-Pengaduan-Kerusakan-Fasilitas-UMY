@@ -271,8 +271,6 @@ const App = (() => {
     updateRegisterFields: AuthFeature.updateRegisterFields,
     openForgotPassword:   AuthFeature.openForgotPassword,
     submitForgotPassword: AuthFeature.submitForgotPassword,
-    demoLogin:            AuthFeature.demoLogin,
-    resetDemoData:        AuthFeature.resetDemoData,
     logout:               AuthFeature.logout,
     togglePassword:       AuthFeature.togglePassword,
     editProfile:          AuthFeature.editProfile,

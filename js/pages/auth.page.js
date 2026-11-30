@@ -57,33 +57,8 @@ function renderLoginPage() {
           Masuk ke Sistem
         </button>
 
-        <div class="auth-divider">atau masuk cepat dengan akun demo</div>
-
-        <div class="demo-login-grid">
-          <button class="btn btn-secondary btn-sm demo-btn" onclick="App.demoLogin('admin')">
-            👑 Admin
-          </button>
-          <button class="btn btn-secondary btn-sm demo-btn" onclick="App.demoLogin('mahasiswa')">
-            🎓 Mahasiswa
-          </button>
-          <button class="btn btn-secondary btn-sm demo-btn" onclick="App.demoLogin('dosen')">
-            👨‍🏫 Dosen
-          </button>
-          <button class="btn btn-secondary btn-sm demo-btn" onclick="App.demoLogin('staf')">
-            💼 Staf
-          </button>
-          <button class="btn btn-secondary btn-sm demo-btn" onclick="App.demoLogin('petugas')">
-            🔧 Petugas
-          </button>
-        </div>
-
         <div class="auth-switch">
           Belum punya akun? <a onclick="App.navigate('register')">Daftar sekarang</a>
-        </div>
-        <div style="text-align:center; margin-top:10px">
-          <button class="btn btn-ghost btn-sm" onclick="App.resetDemoData()">
-            ${Icons.refresh} Reset Data Demo ke Awal
-          </button>
         </div>
       </div>
     </div>

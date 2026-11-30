@@ -24,9 +24,6 @@ function renderDashboardAdmin() {
         <p>Monitor validasi laporan masuk, pengerjaan petugas, validasi hasil, dan riwayat 1 bulan</p>
       </div>
       <div class="page-header-actions">
-        <button class="btn btn-secondary" onclick="App.resetDemoData()" title="Kembalikan data demo ke awal">
-          ${Icons.refresh} Reset Demo
-        </button>
         <button class="btn btn-secondary" onclick="App.exportData()">
           ${Icons.export} Export CSV
         </button>

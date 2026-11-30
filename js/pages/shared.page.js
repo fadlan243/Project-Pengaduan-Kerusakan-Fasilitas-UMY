@@ -186,9 +186,6 @@ function renderProfilPage() {
             <button class="btn btn-secondary btn-full" onclick="App.changePassword()">
               ${Icons.key} Ubah Password
             </button>
-            <button class="btn btn-secondary btn-full" onclick="App.resetDemoData()">
-              ${Icons.refresh} Reset Data Demo
-            </button>
             <button class="btn btn-danger btn-full" onclick="App.logout()">
               ${Icons.logout} Keluar dari Akun
             </button>
