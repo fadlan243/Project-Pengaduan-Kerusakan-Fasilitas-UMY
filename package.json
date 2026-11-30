@@ -1,0 +1,17 @@
+{
+  "name": "sipkfu-pengaduan-fasilitas-umy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIPKFU - Sistem Informasi Pengaduan Kerusakan Fasilitas UMY (front end statis: HTML, CSS, JavaScript)",
+  "scripts": {
+    "start": "serve . --no-clipboard",
+    "dev": "serve . -l 5500 --no-clipboard",
+    "dev:ai": "node dev-server.js"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
